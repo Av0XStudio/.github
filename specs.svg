@@ -1,0 +1,39 @@
+<svg width="1200" height="128" viewBox="0 0 1200 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip-specs">
+      <rect width="1200" height="128" rx="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-specs)">
+    <rect width="1200" height="128" fill="#0B0D10" />
+    <polygon points="0,0 603,0 597,3 0,3" fill="#FFFFFF" />
+    <polygon points="603,0 1200,0 1200,3 597,3" fill="#FF5A00" />
+
+    
+    <line x1="300" y1="24" x2="300" y2="104" stroke="#1E242D" />
+    <line x1="600" y1="24" x2="600" y2="104" stroke="#1E242D" />
+    <line x1="900" y1="24" x2="900" y2="104" stroke="#1E242D" />
+
+    
+    <text x="32" y="42" fill="#FF5A00" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4">01 // EXECUTION</text>
+    <text x="32" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="17" font-weight="700">Local-First</text>
+    <text x="32" y="92" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12.5">Compute runs natively on-device.</text>
+
+    
+    <text x="332" y="42" fill="#FF5A00" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4">02 // PRIVACY</text>
+    <text x="332" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="17" font-weight="700">Zero Cloud</text>
+    <text x="332" y="92" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12.5">No accounts or cloud lock-in.</text>
+
+    
+    <text x="632" y="42" fill="#FF5A00" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4">03 // TELEMETRY</text>
+    <text x="632" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="17" font-weight="700">Zero Tracking</text>
+    <text x="632" y="92" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12.5">No trackers or hidden analytics.</text>
+
+    
+    <text x="932" y="42" fill="#FF5A00" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4">04 // OVERHEAD</text>
+    <text x="932" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="17" font-weight="700">Zero Bloat</text>
+    <text x="932" y="92" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12.5">Minimal footprint, instant launch.</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="126.5" rx="13.25" stroke="#262C36" stroke-width="1.5" />
+  </g>
+</svg>

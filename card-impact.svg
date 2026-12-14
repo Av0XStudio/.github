@@ -1,0 +1,53 @@
+<svg width="590" height="280" viewBox="0 0 590 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip-impact">
+      <rect width="590" height="280" rx="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-impact)">
+    <rect width="590" height="280" fill="#0B0D10" />
+    <rect x="0" y="0" width="420" height="4" fill="#FF5A00" />
+    <rect x="420" y="0" width="170" height="4" fill="#FFFFFF" />
+
+    
+    <rect x="28" y="28" width="44" height="44" rx="10" fill="#161B22" stroke="#2B323D" />
+    <circle cx="50" cy="50" r="12" stroke="#FFFFFF" stroke-width="1.6" />
+    <circle cx="50" cy="50" r="5.5" stroke="#FF5A00" stroke-width="1.6" />
+    <circle cx="50" cy="50" r="2" fill="#FF5A00" />
+
+    
+    <text x="86" y="49" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">Av0X Impact</text>
+    <text x="86" y="68" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">ANDROID · OPTICAL ANALYTICS</text>
+
+    
+    <rect x="462" y="34" width="100" height="26" rx="13" fill="#161B22" stroke="#30363D" />
+    <circle cx="477" cy="47" r="3.5" fill="#FFFFFF" />
+    <text x="489" y="51" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">MOBILE</text>
+
+    
+    <text x="28" y="106" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">Optical shooting target scanner, vector impact detection,</text>
+    <text x="28" y="126" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">and automated session scoring running 100% on-device.</text>
+
+    
+    <rect x="28" y="148" width="168" height="54" rx="8" fill="#13171E" stroke="#232933" />
+    <text x="42" y="168" fill="#FF5A00" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1">CAPTURE</text>
+    <text x="42" y="188" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13" font-weight="700">Optical Scan</text>
+
+    <rect x="211" y="148" width="168" height="54" rx="8" fill="#13171E" stroke="#232933" />
+    <text x="225" y="168" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1">DETECTION</text>
+    <text x="225" y="188" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13" font-weight="700">Vector Impacts</text>
+
+    <rect x="394" y="148" width="168" height="54" rx="8" fill="#13171E" stroke="#232933" />
+    <text x="408" y="168" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1">ANALYTICS</text>
+    <text x="408" y="188" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13" font-weight="700">Auto Scoring</text>
+
+    
+    <line x1="28" y1="218" x2="562" y2="218" stroke="#1E242D" />
+    <text x="28" y="250" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.8">100% OFFLINE · NO ACCOUNT</text>
+
+    <rect x="412" y="231" width="150" height="30" rx="7" fill="#FF5A00" />
+    <text x="487" y="250" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="700">Open Repository →</text>
+
+    <rect x="0.75" y="0.75" width="588.5" height="278.5" rx="13.25" stroke="#262C36" stroke-width="1.5" />
+  </g>
+</svg>
